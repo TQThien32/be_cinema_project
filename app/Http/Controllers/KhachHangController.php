@@ -161,7 +161,7 @@ class KhachHangController extends Controller
         $tieu_de = "Kích hoạt tài khoản";
         $view = "kichHoatTK";
         $noi_dung['ho_va_ten'] = $khachHang->ho_va_ten;
-        $noi_dung['link'] = "https://tminhcinema.deloydz.com/client/kich-hoat/" . $key;
+        $noi_dung['link'] = "https://sun-cinema.deloydz.com/client/kich-hoat/" . $key;
         Mail::to($request->email)->send(new MasterMail($tieu_de, $view, $noi_dung));
 
         return response()->json([
@@ -179,7 +179,7 @@ class KhachHangController extends Controller
             $tieu_de = "Quên mật khẩu";
             $view = "quenMatKhau";
             $noi_dung['ho_va_ten'] = $user->ho_va_ten;
-            $noi_dung['link'] = "https://tminhcinema.deloydz.com/client/dat-lai-mat-khau/" . $key;
+            $noi_dung['link'] = "https://sun-cinema.deloydz.com/client/dat-lai-mat-khau/" . $key;
 
             $user->hash_reset = $key;
             $user->save();

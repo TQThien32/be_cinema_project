@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Xác Nhận Đặt Vé - TminhCinema</title>
+    <title>Xác Nhận Đặt Vé - SunCinema</title>
 </head>
 
 <body
@@ -25,7 +25,7 @@
                             </div>
                             <h1
                                 style="margin: 0; color: #ffffff; font-size: 28px; font-weight: bold; letter-spacing: 1px;">
-                                TminhCinema</h1>
+                                SunCinema</h1>
                             <p
                                 style="margin: 10px 0 0 0; color: #ffd700; font-size: 14px; text-transform: uppercase; letter-spacing: 0.5px;">
                                 Cinema Experience</p>
@@ -224,7 +224,7 @@
                     <tr>
                         <td style="background-color: #1a1a2e; padding: 30px 40px; text-align: center;">
                             <h3 style="margin: 0 0 15px 0; color: #ffd700; font-size: 20px; font-weight: bold;">
-                                TminhCinema</h3>
+                                SunCinema</h3>
                             <p style="margin: 0 0 10px 0; color: #ffffff; font-size: 14px;">Trải nghiệm điện ảnh đỉnh
                                 cao</p>
                             <p style="margin: 0 0 15px 0; color: #cccccc; font-size: 12px;">
@@ -234,7 +234,7 @@
                             </p>
                             <div style="margin-top: 20px; padding-top: 20px; border-top: 1px solid #ffffff33;">
                                 <p style="margin: 0; color: #999999; font-size: 11px;">
-                                    © 2024 TminhCinema. Tất cả quyền được bảo lưu.<br>
+                                    © 2024 SunCinema. Tất cả quyền được bảo lưu.<br>
                                     Email này được gửi tự động, vui lòng không phản hồi.
                                 </p>
                             </div>

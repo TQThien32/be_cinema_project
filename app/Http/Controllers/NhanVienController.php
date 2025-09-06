@@ -168,7 +168,7 @@ class NhanVienController extends Controller
             $tieu_de = "Quên mật khẩu";
             $view = "quenMatKhau";
             $noi_dung['ho_va_ten'] = $user->ho_va_ten;
-            $noi_dung['link'] = "https://tminhcinema.deloydz.com/client/dat-lai-mat-khau/" . $key;
+            $noi_dung['link'] = "https://be-suncinema.deloydz.com/client/dat-lai-mat-khau/" . $key;
 
             $user->hash_reset = $key;
             $user->save();

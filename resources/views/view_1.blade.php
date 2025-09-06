@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Xác Minh Đăng Ký - TminhCinema</title>
+    <title>Xác Minh Đăng Ký - SunCinema</title>
 </head>
 
 <body
@@ -22,11 +22,11 @@
                                 style="background-color: #ffffff; display: inline-block; padding: 15px 25px; border-radius: 8px; margin-bottom: 20px;">
                                 <h1
                                     style="margin: 0; color: #667eea; font-size: 28px; font-weight: bold; letter-spacing: 1px;">
-                                    🎬 TminhCinema
+                                    🎬 SunCinema
                                 </h1>
                             </div>
                             <h2 style="margin: 0; color: #ffffff; font-size: 24px; font-weight: 300;">
-                                Chào mừng bạn đến với TminhCinema!
+                                Chào mừng bạn đến với SunCinema!
                             </h2>
                         </td>
                     </tr>
@@ -39,7 +39,7 @@
                                     Xác Minh Tài Khoản Của Bạn
                                 </h3>
                                 <p style="color: #666666; font-size: 16px; margin-bottom: 25px; line-height: 1.8;">
-                                    Cảm ơn <b>{{$data['ho_va_ten']}}</b> đã đăng ký tài khoản tại <strong>TminhCinema</strong>!
+                                    Cảm ơn <b>{{$data['ho_va_ten']}}</b> đã đăng ký tài khoản tại <strong>SunCinema</strong>!
                                     Để hoàn tất quá trình đăng ký và bắt đầu trải nghiệm những bộ phim tuyệt vời,
                                     vui lòng nhấp vào nút bên dưới để xác minh địa chỉ email của bạn.
                                 </p>
@@ -91,7 +91,7 @@
                             <div
                                 style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); border-radius: 12px; padding: 25px; text-align: center;">
                                 <h4 style="color: #ffffff; font-size: 18px; margin-bottom: 15px; font-weight: 600;">
-                                    🎉 Những gì đang chờ bạn tại TminhCinema:
+                                    🎉 Những gì đang chờ bạn tại SunCinema:
                                 </h4>
                                 <div style="display: flex; justify-content: space-around; flex-wrap: wrap; gap: 15px;">
                                     <div style="flex: 1; min-width: 150px;">
@@ -119,7 +119,7 @@
                         <td style="background-color: #2c3e50; padding: 30px; text-align: center;">
                             <div style="margin-bottom: 20px;">
                                 <h3 style="color: #ffffff; font-size: 20px; margin-bottom: 15px; font-weight: 600;">
-                                    🎬 TminhCinema
+                                    🎬 SunCinema
                                 </h3>
                                 <p style="color: #bdc3c7; font-size: 14px; margin: 0; line-height: 1.6;">
                                     Hệ thống rạp chiếu phim hiện đại | Trải nghiệm điện ảnh đỉnh cao
@@ -131,7 +131,7 @@
                                     📧 Email này được gửi tự động, vui lòng không reply.
                                 </p>
                                 <p style="color: #95a5a6; font-size: 12px; margin: 0;">
-                                    © {{ date('Y') }} TminhCinema. All rights reserved.
+                                    © {{ date('Y') }} SunCinema. All rights reserved.
                                 </p>
                                 <div style="margin-top: 15px;">
                                     <a href="#"

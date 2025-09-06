@@ -272,7 +272,7 @@ class DonHangController extends Controller
                         $a['ten_phim'] = $ve->ten_phim;
                         $a['suat_chieu'] = $ve->thoi_gian_bat_dau;
                         $a['ma_giao_dich'] = $item['refNo'];
-                        $a['link_qr_code'] = 'https://tminhcinema.deloydz.com/admin/in-ve/' . $code;
+                        $a['link_qr_code'] = 'https://sun-cinema.deloydz.com/admin/in-ve/' . $code;
 
                         Mail::to($khach_hang->email)->send(new MasterMail('Xác Nhận Đơn Hàng', 'xacNhanDonHang', $a));
                     }

@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Reset Mật Khẩu - TminhCinema</title>
+    <title>Reset Mật Khẩu - SunCinema</title>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
 
@@ -27,7 +27,7 @@
                             <div style="position: relative; z-index: 1;">
                                 <h1
                                     style="margin: 0; color: #ffffff; font-size: 32px; font-weight: 700; letter-spacing: -0.5px; text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);">
-                                    🎬 TminhCinema
+                                    🎬 SunCinema
                                 </h1>
                                 <p
                                     style="margin: 8px 0 0 0; color: #e2e8f0; font-size: 16px; font-weight: 400; opacity: 0.9;">
@@ -67,7 +67,7 @@
 
                             <p
                                 style="margin: 0 0 25px 0; color: #64748b; font-size: 16px; text-align: center; line-height: 1.6;">
-                                Bạn đã yêu cầu reset mật khẩu cho tài khoản TminhCinema của mình.
+                                Bạn đã yêu cầu reset mật khẩu cho tài khoản SunCinema của mình.
                                 Nhấn vào nút bên dưới để tạo mật khẩu mới.
                             </p>
 
@@ -157,7 +157,7 @@
                             style="background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%); padding: 30px 40px; text-align: center; border-top: 1px solid #e2e8f0;">
                             <div style="margin-bottom: 20px;">
                                 <h3 style="margin: 0 0 8px 0; color: #475569; font-size: 18px; font-weight: 600;">
-                                    🎬 TminhCinema
+                                    🎬 SunCinema
                                 </h3>
                                 <p style="margin: 0; color: #64748b; font-size: 14px;">
                                     Trải nghiệm điện ảnh đẳng cấp thế giới
@@ -181,7 +181,7 @@
 
                             <div style="border-top: 1px solid #cbd5e1; padding-top: 20px;">
                                 <p style="margin: 0 0 8px 0; color: #64748b; font-size: 12px;">
-                                    © 2024 TminhCinema. Tất cả quyền được bảo lưu.
+                                    © 2024 SunCinema. Tất cả quyền được bảo lưu.
                                 </p>
                                 <p style="margin: 0; color: #94a3b8; font-size: 11px;">
                                     Địa chỉ: 123 Đường Điện Ảnh, Quận 1, TP.HCM | Hotline: 1900-CINEMA

@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Đơn Hàng Thành Công - TminhCinema</title>
+    <title>Đơn Hàng Thành Công - SunCinema</title>
     <style>
         body {
             margin: 0;
@@ -301,7 +301,7 @@
     <div class="container">
         <!-- Header -->
         <div class="header">
-            <div class="logo">🎬 TminhCinema</div>
+            <div class="logo">🎬 SunCinema</div>
             <p class="tagline">Trải nghiệm điện ảnh đỉnh cao</p>
         </div>
 
@@ -314,7 +314,7 @@
 
             <p style="font-size: 18px; color: #333; text-align: center; margin: 20px 0;">
                 Chào <strong>{{ $data['ten_khach_hang'] }}</strong>,<br>
-                Cảm ơn bạn đã lựa chọn TminhCinema! Đơn hàng của bạn đã được thanh toán thành công.
+                Cảm ơn bạn đã lựa chọn SunCinema! Đơn hàng của bạn đã được thanh toán thành công.
             </p>
 
             <!-- Order Information -->
@@ -373,7 +373,7 @@
         <!-- Footer -->
         <div class="footer">
             <div class="footer-content">
-                <div class="logo" style="font-size: 24px; margin-bottom: 15px;">🎬 TminhCinema</div>
+                <div class="logo" style="font-size: 24px; margin-bottom: 15px;">🎬 SunCinema</div>
                 <p>Hệ thống rạp chiếu phim hàng đầu Việt Nam</p>
 
                 <div class="footer-links">
@@ -390,7 +390,7 @@
             </div>
 
             <div class="copyright">
-                <p>&copy; 2024 TminhCinema. Tất cả quyền được bảo lưu.</p>
+                <p>&copy; 2024 SunCinema. Tất cả quyền được bảo lưu.</p>
                 <p>Email này được gửi tự động, vui lòng không trả lời trực tiếp.</p>
             </div>
         </div>
